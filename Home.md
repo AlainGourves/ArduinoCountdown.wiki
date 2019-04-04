@@ -1,1 +1,3 @@
-Welcome to the ArduinoCountdown wiki!
+## Schematics
+
+![Schematics](img/Schematics.png "Schematics")
